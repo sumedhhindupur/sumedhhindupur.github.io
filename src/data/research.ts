@@ -25,7 +25,7 @@ export const groups: { theme: string; blurb: string; projects: Project[] }[] = [
       {
         title: 'When Models Don’t Manipulate Manifolds: The Geometry of a Comparison Task',
         authors: 'Sai Sumedh R. Hindupur, Hadas Orgad, Thomas Fel, Demba Ba',
-        venue: 'Preprint',
+        venue: 'ICLR 2027',
         summary: 'Qwen2.5-7B represents numbers on curved manifolds, yet compares them using linear representations. We distil its computation into a concise algorithm that extends to longer sequences.',
         media: '/media/comparison.jpg',
         links: [{ label: 'Paper', url: 'https://arxiv.org/abs/2609.37680' }],
